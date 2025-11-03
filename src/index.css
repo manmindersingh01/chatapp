@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@300;400;500;600;700;800;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 45 100% 98%;
+    --foreground: 240 10% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 15%;
+    --primary: 4 86% 70%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 280 85% 68%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 280 30% 95%;
+    --muted-foreground: 240 5% 45%;
+    --accent: 170 75% 60%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 280 25% 88%;
+    --input: 280 25% 85%;
+    --ring: 4 86% 70%;
+    --radius: 1.25rem;
+  }
+
+  .dark {
+    --background: 245 15% 8%;
+    --foreground: 45 100% 98%;
+    --card: 245 12% 12%;
+    --card-foreground: 45 100% 98%;
+    --popover: 245 12% 12%;
+    --popover-foreground: 45 100% 98%;
+    --primary: 4 90% 65%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 280 80% 65%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 245 10% 18%;
+    --muted-foreground: 240 5% 65%;
+    --accent: 170 70% 55%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 245 10% 22%;
+    --input: 245 10% 25%;
+    --ring: 4 90% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  }
+}
